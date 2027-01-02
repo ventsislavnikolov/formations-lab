@@ -1,0 +1,6 @@
+# Install new releases right away: turns off pnpm's default 24-hour wait.
+minimumReleaseAge: 0
+
+allowBuilds:
+  # Hooks are installed by `prepare`, not lefthook's postinstall.
+  lefthook: false
