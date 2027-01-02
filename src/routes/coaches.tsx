@@ -3,10 +3,11 @@ import { ArrowLeftRight, Square } from "lucide-react";
 import { useCallback } from "react";
 import { z } from "zod";
 import { AppShell } from "#/components/app-shell";
-import { Pitch, type PitchPlayer } from "#/components/pitch";
+import type { PitchPlayer } from "#/components/pitch";
+import { Pitch } from "#/components/pitch";
 import { formationIds } from "#/lib/formations";
+import type { CoachShape } from "#/lib/stats";
 import {
-  type CoachShape,
   METRICS,
   metricScale,
   SB_POSITION,
@@ -81,7 +82,10 @@ function CoachSelect({
     (a, b) => rank(a) - rank(b) || a.localeCompare(b)
   );
   return (
-    <label className="grid min-w-0 flex-[1_1_260px] gap-1" htmlFor={id}>
+    <label
+      className="grid min-w-0 flex-[1_1_260px] grid-cols-1 gap-1"
+      htmlFor={id}
+    >
       <span className="eyebrow">{label}</span>
       <select
         className="border-line bg-surface text-ink max-w-full rounded-lg border px-2.5 py-2"
