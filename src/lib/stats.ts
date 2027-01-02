@@ -37,13 +37,7 @@ export interface Coach {
 }
 
 export type MetricKey =
-  | "poss"
-  | "ppda"
-  | "press_x"
-  | "press_hi"
-  | "def_x"
-  | "plen"
-  | "fwd";
+  "poss" | "ppda" | "press_x" | "press_hi" | "def_x" | "plen" | "fwd";
 
 interface StatsData {
   byEra: Record<string, Count[]>;

@@ -1,7 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { AppShell } from "#/components/app-shell";
 import { formationIds } from "#/lib/formations";
-import { type Count, stats } from "#/lib/stats";
+import type { Count } from "#/lib/stats";
+import { stats } from "#/lib/stats";
 import { cn } from "#/lib/utils";
 
 export const Route = createFileRoute("/atlas")({
